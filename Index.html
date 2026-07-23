@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Bbyyy ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3,#1a001f);
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    align-items:center;
+    overflow-x:hidden;
+    overflow-y:auto;
+    color:white;
+    padding:20px 0;
+}
+
+/* Floating hearts */
+.heart{
+    position:absolute;
+    font-size:25px;
+    animation:float 8s linear infinite;
+    opacity:.8;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) scale(0);
+    }
+    100%{
+        transform:translateY(-10vh) scale(1.5);
+    }
+}
+
+.card{
+    width:90%;
+    max-width:450px;
+    padding:30px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    box-shadow:0 0 40px rgba(255,255,255,.3);
+    text-align:center;
+    border:1px solid rgba(255,255,255,.3);
+    animation:pop 1s ease;
+}
+
+@keyframes pop{
+    from{
+        transform:scale(.5);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+h1{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.letter{
+    font-size:16px;
+    line-height:1.7;
+    margin-top:20px;
+    text-align:left;
+}
+
+.name{
+    color:#ffd1dc;
+    font-weight:bold;
+}
+
+.question{
+    margin-top:25px;
+    font-size:22px;
+}
+
+button{
+    margin:15px 8px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#ff2e63;
+    color:white;
+}
+
+#no{
+    background:white;
+    color:#ff2e63;
+    position:relative;
+}
+
+.song{
+    margin-top:15px;
+    padding:10px 20px;
+    border-radius:25px;
+    background:#ffffff30;
+    display:inline-block;
+}
+
+.footer{
+    margin-top:20px;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>For My Bbyyy ❤️</h1>
+
+<div class="letter">
+
+Dear <span class="name">Bbyyy</span> ❤️,<br><br>
+
+I'm really sorry... Please mujhe maaf kar do 🥺<br><br>
+
+Ye ek mahina maine kaise bitaya hai, sirf main hi jaanta hoon.
+Iss ek mahine ne mujhe samjha diya ki
+<strong>I'm nothing without you.</strong><br><br>
+
+Tumhari presence meri life mein positivity aur happiness lekar aati hai.
+Tum mere liye bahut important ho ❤️<br><br>
+
+Mujhe apni galti ka sach mein regret hai.
+Please mujhe ek chance do sab kuch theek karne ka.<br><br>
+
+I am really sorry Bbyyy ❤️
+
+</div>
+
+
+<div class="song">
+🎵 Our Song: Jaan Ho Meri
+</div>
+
+
+<div class="question">
+Tum mujhe maaf karogi? 🥺
+</div>
+
+<button id="yesBtn">Yes ❤️</button>
+<button id="noBtn">No 😭</button>
+
+<div class="footer">
+Forever yours,<br>
+<strong>Rudra ❤️</strong>
+</div>
+
+</div>
+
+
+<script>
+</script>
+<!-- PART 2 START -->
+
+<style>
+.heart{
+    position: fixed;
+    color: pink;
+    font-size: 25px;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall{
+    0%{
+        transform: translateY(-10vh);
+        opacity:1;
+    }
+    100%{
+        transform: translateY(100vh);
+        opacity:0;
+    }
+}
+
+.song-box{
+  .song-box{
+    width:90%;
+    max-width:450px;
+    margin:30px auto;
+    padding:20px;
+    background:#333;
+    border-radius:15px;
+    text-align:center;
+    word-wrap:break-word;
+}
+
+.song-box p{
+    font-size:16px;
+    line-height:1.6;
+}
+
+audio{
+    width:100%;
+}
+
+.photo{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-top:20px;
+    box-shadow:0 0 20px pink;
+}
+</style>
+
+
+<div class="song-box">
+
+<h2>🎵 Jaan Ho Meri ❤️</h2>
+
+<p>
+Bbyy i miss you so so so muchhhh...<br>
+Kuch galtiyan ho gayi, par dil se sorry ❤️
+</p>
+
+<!-- Yaha apni photo ka naam likhna -->
+<img src="Images/Neha.jpeg" width="200">
+
+<br><br>
+
+<audio controls autoplay>
+    <source src="music/video (1).mp3" type="audio/mp3">
+</audio>
+
+</div>
+
+
+<script>
+
+function createHeart(){
+    let heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"%";
+    heart.style.animationDuration=(Math.random()*3+2)+"s";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },5000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+const yesBtn = document.getElementById("yesBtn");
+
+noBtn.addEventListener("mouseover", () => {
+    noBtn.style.position = "absolute";
+    noBtn.style.left = Math.random() * 80 + "%";
+    noBtn.style.top = Math.random() * 80 + "%";
+});
+
+yesBtn.addEventListener("click", () => {
+    alert("I knew it ❤️🥹");
+    let song = document.getElementById("song");
+    song.play();
+});
+</script>
+<audio id="song">
+    <source src="music/video (1).mp3" type="audio/mp3">
+</audio>
+</body>
+</html>
